@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "MYFIT",
+    "slug": "myfit",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "myfit",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.myfit.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
